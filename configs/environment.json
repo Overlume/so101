@@ -1,0 +1,10 @@
+{
+  "lerobot": "0.6.2",
+  "num2words": "0.5.14",
+  "numpy": "2.2.6",
+  "accelerate": "1.15.0",
+  "opencv-python-headless": "4.13.0.92",
+  "transformers": "5.5.4",
+  "torch": "2.11.0",
+  "lerobot_commit": "5831498454e93c71d209ff2e5e823e434f1efd15"
+}

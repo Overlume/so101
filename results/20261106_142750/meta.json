@@ -1,0 +1,40 @@
+{
+ "checkpoints": [
+  2500,
+  5000,
+  7500,
+  10000
+ ],
+ "trials": 10,
+ "duration": 20.0,
+ "fps": 30.0,
+ "n_exec": 30,
+ "task": "so101_grab_orange_cube_v2",
+ "place": [
+  321.8,
+  325.0
+ ],
+ "ckpt_root": "/home/overlume/so101/so101-act-real/models/act-output/act_v5/checkpoints",
+ "order": "grouped",
+ "starts": "P1:216,147;P4:196,225",
+ "trim_pause": true,
+ "trim_thresh": 2.0,
+ "auto_retry": 0,
+ "auto_verdict": true,
+ "start_list": [
+  [
+   "P1",
+   [
+    216,
+    147
+   ]
+  ],
+  [
+   "P4",
+   [
+    196,
+    225
+   ]
+  ]
+ ]
+}

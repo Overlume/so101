@@ -1,0 +1,24 @@
+diff --git a/src/lerobot/scripts/lerobot_record.py b/src/lerobot/scripts/lerobot_record.py
+index 820f0046..3c462869 100644
+--- a/src/lerobot/scripts/lerobot_record.py
++++ b/src/lerobot/scripts/lerobot_record.py
+@@ -549,6 +549,19 @@ def record(
+                     timer.restart()
+                     continue
+ 
++                # 空回合保护：在 reset 阶段按 → 也会置 exit_early，
++                # 此时 buffer 里一帧都没有，save_episode 会抛
++                # ValueError("You must add one or several frames ...")。
++                # 直接跳过这一轮，等价于"按 → 立刻开始下一回合"。
++                if not dataset.has_pending_frames:
++                    logging.warning(
++                        "No frames were recorded for this episode (arrow pressed during reset?); "
++                        "skipping empty episode instead of crashing."
++                    )
++                    dataset.clear_episode_buffer()
++                    timer.restart()
++                    continue
++
+                 dataset.save_episode()
+                 recorded_episodes += 1
+                 # Close the window on the episode just saved.  The digest is emitted on

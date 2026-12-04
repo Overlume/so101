@@ -1,0 +1,143 @@
+{
+  "datasets": [
+    {
+      "name": "grab_orange_cube_dagger",
+      "total_episodes": 15,
+      "total_frames": 4078,
+      "total_tasks": 1,
+      "fps": 30,
+      "codebase_version": "v3.0",
+      "robot_type": "so_follower"
+    },
+    {
+      "name": "grab_orange_cube_newcam",
+      "total_episodes": 20,
+      "total_frames": 8481,
+      "total_tasks": 1,
+      "fps": 30,
+      "codebase_version": "v3.0",
+      "robot_type": "so_follower"
+    },
+    {
+      "name": "grab_orange_cube_test",
+      "total_episodes": 10,
+      "total_frames": 4393,
+      "total_tasks": 1,
+      "fps": 30,
+      "codebase_version": "v3.0",
+      "robot_type": "so_follower"
+    },
+    {
+      "name": "grab_orange_cube_v3",
+      "total_episodes": 144,
+      "total_frames": 58693,
+      "total_tasks": 3,
+      "fps": 30,
+      "codebase_version": "v3.0",
+      "robot_type": "so_follower"
+    },
+    {
+      "name": "grab_orange_cube_v3b",
+      "total_episodes": 164,
+      "total_frames": 67174,
+      "total_tasks": 3,
+      "fps": 30,
+      "codebase_version": "v3.0",
+      "robot_type": "so_follower"
+    }
+  ],
+  "models": [
+    {
+      "path": "models/act-output/act_v2/checkpoints/070000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v2/checkpoints/080000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v2/checkpoints/090000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v2/checkpoints/100000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v3/checkpoints/040000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v3/checkpoints/050000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v3/checkpoints/060000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v3/checkpoints/070000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v3/checkpoints/080000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v4/checkpoints/005000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v4/checkpoints/010000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v4/checkpoints/015000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v4/checkpoints/020000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v5/checkpoints/002500/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v5/checkpoints/005000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v5/checkpoints/007500/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/act-output/act_v5/checkpoints/010000/pretrained_model",
+      "type": "act"
+    },
+    {
+      "path": "models/smolvla-output/smolvla_50k_20261126_091028/checkpoints/010000/pretrained_model",
+      "type": "smolvla"
+    },
+    {
+      "path": "models/smolvla-output/smolvla_50k_20261126_091028/checkpoints/020000/pretrained_model",
+      "type": "smolvla"
+    },
+    {
+      "path": "models/smolvla-output/smolvla_50k_20261126_091028/checkpoints/030000/pretrained_model",
+      "type": "smolvla"
+    },
+    {
+      "path": "models/smolvla-output/smolvla_50k_20261126_091028/checkpoints/040000/pretrained_model",
+      "type": "smolvla"
+    },
+    {
+      "path": "models/smolvla-output/smolvla_50k_20261126_091028/checkpoints/050000/pretrained_model",
+      "type": "smolvla"
+    },
+    {
+      "path": "models/smolvla-output/smolvla_smoke_20261125_223555/checkpoints/000020/pretrained_model",
+      "type": "smolvla"
+    }
+  ]
+}
